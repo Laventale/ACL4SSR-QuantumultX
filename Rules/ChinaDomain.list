@@ -316,6 +316,7 @@ host, dota2.wmsj.cn, 🎯 全球直连
 host, wmsjsteam.com, 🎯 全球直连
 host, dl.steam.clngaa.com, 🎯 全球直连
 host, dl.steam.ksyna.com, 🎯 全球直连
+host, gstore.val.manlaxy.com, 🎯 全球直连
 host, st.dl.bscstorage.net, 🎯 全球直连
 host, st.dl.eccdnx.com, 🎯 全球直连
 host, st.dl.pinyuncloud.com, 🎯 全球直连
@@ -324,6 +325,7 @@ host, steampipe.steamcontent.tnkjmec.com, 🎯 全球直连
 host, steampowered.com.8686c.com, 🎯 全球直连
 host, steamstatic.com.8686c.com, 🎯 全球直连
 host-suffix, foxmail.com, 🎯 全球直连
+host-suffix, gcloudsvcs.com, 🎯 全球直连
 host-suffix, gtimg.com, 🎯 全球直连
 host-suffix, idqqimg.com, 🎯 全球直连
 host-suffix, igamecj.com, 🎯 全球直连
@@ -634,3 +636,9 @@ host-suffix, zhongsou.com, 🎯 全球直连
 host-suffix, zhuihd.com, 🎯 全球直连
 host-suffix, cmbchina.com, 🎯 全球直连
 host-suffix, 95516.com, 🎯 全球直连
+host, cn.download.nvidia.com, 🎯 全球直连
+host-suffix, made-in-china.com, 🎯 全球直连
+host-suffix, micstatic.com, 🎯 全球直连
+host-suffix, focuschina.com, 🎯 全球直连
+host-suffix, vemic.com, 🎯 全球直连
+host-suffix, trademessenger.com, 🎯 全球直连
